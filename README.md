@@ -38,36 +38,36 @@ I'm a passionate developer with a love for building scalable and user-friendly a
 
 <table>
   <tr>
-    <td align="center" width="70" height="70"><img src="https://raw.githubusercontent.com/tm-fuad05/tmfuad-portfolio/main/public/images/icons/javascript.png" width="38" height="38" alt="JavaScript" /></td>
-    <td align="center" width="70" height="70"><img src="https://raw.githubusercontent.com/tm-fuad05/tmfuad-portfolio/main/public/images/icons/typescript.png" width="38" height="38" alt="TypeScript" /></td>
-    <td align="center" width="70" height="70"><img src="https://raw.githubusercontent.com/tm-fuad05/tmfuad-portfolio/main/public/images/icons/react.png" width="38" height="38" alt="React" /></td>
-    <td align="center" width="70" height="70"><img src="https://raw.githubusercontent.com/tm-fuad05/tmfuad-portfolio/main/public/images/icons/nextjs.png" width="38" height="38" alt="Next.js" /></td>
-    <td align="center" width="70" height="70"><img src="https://raw.githubusercontent.com/tm-fuad05/tmfuad-portfolio/main/public/images/icons/tailwind.png" width="44" height="27" alt="Tailwind CSS" /></td>
-    <td align="center" width="70" height="70"><img src="https://raw.githubusercontent.com/tm-fuad05/tmfuad-portfolio/main/public/images/icons/motion.png" width="38" height="38" alt="Framer Motion" /></td>
-    <td align="center" width="70" height="70"><img src="https://raw.githubusercontent.com/tm-fuad05/tmfuad-portfolio/main/public/images/icons/zustand.svg" width="38" height="38" alt="Zustand" /></td>
-    <td align="center" width="70" height="70"><img src="https://raw.githubusercontent.com/tm-fuad05/tmfuad-portfolio/main/public/images/icons/tanstack.png" width="38" height="38" alt="TanStack Query" /></td>
-    <td align="center" width="70" height="70"><img src="https://raw.githubusercontent.com/tm-fuad05/tmfuad-portfolio/main/public/images/icons/zod.png" width="38" height="34" alt="Zod" /></td>
+    <td align="center" width="70" height="70"><img src="https://res.cloudinary.com/djdzuwgqr/image/upload/v1796041072/zfdju3khn0mnuik3mbap.png" width="38" height="38" alt="JavaScript" /></td>
+    <td align="center" width="70" height="70"><img src="https://res.cloudinary.com/djdzuwgqr/image/upload/v1796041100/wyjjrnhdlflagfybkfps.png" width="38" height="38" alt="TypeScript" /></td>
+    <td align="center" width="70" height="70"><img src="https://res.cloudinary.com/djdzuwgqr/image/upload/v1796041090/lvtp8q4gracie8xzntei.png" width="38" height="38" alt="React" /></td>
+    <td align="center" width="70" height="70"><img src="https://res.cloudinary.com/djdzuwgqr/image/upload/v1796041082/fdlopmquohyexhc6hdv4.png" width="38" height="38" alt="Next.js" /></td>
+    <td align="center" width="70" height="70"><img src="https://res.cloudinary.com/djdzuwgqr/image/upload/v1796041100/o0vaqsa7cmbfycei2sw2.png" width="44" height="27" alt="Tailwind CSS" /></td>
+    <td align="center" width="70" height="70"><img src="https://res.cloudinary.com/djdzuwgqr/image/upload/v1796041073/kndf43pgnmzrv0smyycy.png" width="38" height="38" alt="Framer Motion" /></td>
+    <td align="center" width="70" height="70"><img src="https://res.cloudinary.com/djdzuwgqr/image/upload/v1796041115/vigilrw4imqhxa7ynkyc.svg" width="38" height="38" alt="Zustand" /></td>
+    <td align="center" width="70" height="70"><img src="https://res.cloudinary.com/djdzuwgqr/image/upload/v1796041101/x5ah07omzg3yhqemy6et.png" width="38" height="38" alt="TanStack Query" /></td>
+    <td align="center" width="70" height="70"><img src="https://res.cloudinary.com/djdzuwgqr/image/upload/v1796041114/ck13hjv5vq1vyzee100y.png" width="38" height="34" alt="Zod" /></td>
   </tr>
   <tr>
-    <td align="center" width="70" height="70"><img src="https://raw.githubusercontent.com/tm-fuad05/tmfuad-portfolio/main/public/images/icons/node.png" width="38" height="38" alt="Node.js" /></td>
+    <td align="center" width="70" height="70"><img src="https://res.cloudinary.com/djdzuwgqr/image/upload/v1796041089/dypnyisf22cohd2m35ii.png" width="38" height="38" alt="Node.js" /></td>
     <td align="center" width="70" height="70"><img src="https://skillicons.dev/icons?i=express" width="38" height="38" alt="Express" /></td>
-    <td align="center" width="70" height="70"><img src="https://raw.githubusercontent.com/tm-fuad05/tmfuad-portfolio/main/public/images/icons/nestjs.webp" width="38" height="38" alt="NestJS" /></td>
-    <td align="center" width="70" height="70"><img src="https://raw.githubusercontent.com/tm-fuad05/tmfuad-portfolio/main/public/images/icons/mongodb.png" width="38" height="38" alt="MongoDB" /></td>
-    <td align="center" width="70" height="70"><img src="https://raw.githubusercontent.com/tm-fuad05/tmfuad-portfolio/main/public/images/icons/postgresql.png" width="38" height="38" alt="PostgreSQL" /></td>
-    <td align="center" width="70" height="70"><img src="https://raw.githubusercontent.com/tm-fuad05/tmfuad-portfolio/main/public/images/icons/redis.webp" width="38" height="38" alt="Redis" /></td>
-    <td align="center" width="70" height="70"><img src="https://raw.githubusercontent.com/tm-fuad05/tmfuad-portfolio/main/public/images/icons/mongoose.webp" width="38" height="38" alt="Mongoose" /></td>
-    <td align="center" width="70" height="70"><img src="https://raw.githubusercontent.com/tm-fuad05/tmfuad-portfolio/main/public/images/icons/prisma.png" width="38" height="38" alt="Prisma" /></td>
-    <td align="center" width="70" height="70"><img src="https://raw.githubusercontent.com/tm-fuad05/tmfuad-portfolio/main/public/images/icons/firebase.png" width="38" height="38" alt="Firebase" /></td>
+    <td align="center" width="70" height="70"><img src="https://res.cloudinary.com/djdzuwgqr/image/upload/v1796041081/smowyshk65ahuzrsyv4y.webp" width="38" height="38" alt="NestJS" /></td>
+    <td align="center" width="70" height="70"><img src="https://res.cloudinary.com/djdzuwgqr/image/upload/v1796041072/o9qkkwbw8fptcnxy0ux5.png" width="38" height="38" alt="MongoDB" /></td>
+    <td align="center" width="70" height="70"><img src="https://res.cloudinary.com/djdzuwgqr/image/upload/v1796041090/tawmqonzow5ojkvthgvr.png" width="38" height="38" alt="PostgreSQL" /></td>
+    <td align="center" width="70" height="70"><img src="https://res.cloudinary.com/djdzuwgqr/image/upload/v1796041090/hnxogd5xn08nkpuinsbb.webp" width="38" height="38" alt="Redis" /></td>
+    <td align="center" width="70" height="70"><img src="https://res.cloudinary.com/djdzuwgqr/image/upload/v1796041072/fmfkstigtabw3utwhpmv.webp" width="38" height="38" alt="Mongoose" /></td>
+    <td align="center" width="70" height="70"><img src="https://res.cloudinary.com/djdzuwgqr/image/upload/v1796041090/atmyqoe6orsf5ssyv4my.png" width="38" height="38" alt="Prisma" /></td>
+    <td align="center" width="70" height="70"><img src="https://res.cloudinary.com/djdzuwgqr/image/upload/v1796041071/zfw2qhibrvxid28iu0s2.png" width="38" height="38" alt="Firebase" /></td>
   </tr>
   <tr>
-    <td align="center" width="70" height="70"><img src="https://raw.githubusercontent.com/tm-fuad05/tmfuad-portfolio/main/public/images/icons/supabase.svg" width="38" height="38" alt="Supabase" /></td>
-    <td align="center" width="70" height="70"><img src="https://raw.githubusercontent.com/tm-fuad05/tmfuad-portfolio/main/public/images/icons/betterauth.png" width="38" height="38" alt="Better Auth" /></td>
-    <td align="center" width="70" height="70"><img src="https://raw.githubusercontent.com/tm-fuad05/tmfuad-portfolio/main/public/images/icons/clerk.png" width="38" height="38" alt="Clerk" /></td>
-    <td align="center" width="70" height="70"><img src="https://raw.githubusercontent.com/tm-fuad05/tmfuad-portfolio/main/public/images/icons/jwt.svg" width="38" height="38" alt="JWT" /></td>
-    <td align="center" width="70" height="70"><img src="https://raw.githubusercontent.com/tm-fuad05/tmfuad-portfolio/main/public/images/icons/postman.png" width="38" height="38" alt="Postman" /></td>
-    <td align="center" width="70" height="70"><img src="https://raw.githubusercontent.com/tm-fuad05/tmfuad-portfolio/main/public/images/icons/git.png" width="38" height="38" alt="Git" /></td>
-    <td align="center" width="70" height="70"><img src="https://raw.githubusercontent.com/tm-fuad05/tmfuad-portfolio/main/public/images/icons/github.webp" width="38" height="38" alt="GitHub" /></td>
-    <td align="center" width="70" height="70"><img src="https://raw.githubusercontent.com/tm-fuad05/tmfuad-portfolio/main/public/images/icons/vscode.png" width="38" height="38" alt="VS Code" /></td>
+    <td align="center" width="70" height="70"><img src="https://res.cloudinary.com/djdzuwgqr/image/upload/v1796041099/cpqqrtgh3be1zqi6xyr6.svg" width="38" height="38" alt="Supabase" /></td>
+    <td align="center" width="70" height="70"><img src="https://res.cloudinary.com/djdzuwgqr/image/upload/v1796041075/tu7ew4a0lxt1tbhsla4g.png" width="38" height="38" alt="Better Auth" /></td>
+    <td align="center" width="70" height="70"><img src="https://res.cloudinary.com/djdzuwgqr/image/upload/v1796041071/czsirc85ksqzzf5xvdy3.png" width="38" height="38" alt="Clerk" /></td>
+    <td align="center" width="70" height="70"><img src="https://res.cloudinary.com/djdzuwgqr/image/upload/v1796041073/b3f4dxy35afrmienwjjm.svg" width="38" height="38" alt="JWT" /></td>
+    <td align="center" width="70" height="70"><img src="https://res.cloudinary.com/djdzuwgqr/image/upload/v1796041089/lvj0fazxvqnklts1m0ne.png" width="38" height="38" alt="Postman" /></td>
+    <td align="center" width="70" height="70"><img src="https://res.cloudinary.com/djdzuwgqr/image/upload/v1796041071/xd9doh9mrsfhkwmvamxc.png" width="38" height="38" alt="Git" /></td>
+    <td align="center" width="70" height="70"><img src="https://res.cloudinary.com/djdzuwgqr/image/upload/v1796041072/grp0w4nork8fz7zegyhr.webp" width="38" height="38" alt="GitHub" /></td>
+    <td align="center" width="70" height="70"><img src="https://res.cloudinary.com/djdzuwgqr/image/upload/v1796041111/ntxmjnt2xpzbcanp5erz.png" width="38" height="38" alt="VS Code" /></td>
     <td align="center" width="70" height="70"><img src="https://skillicons.dev/icons?i=vercel" width="38" height="38" alt="Vercel" /></td>
   </tr>
 </table>
